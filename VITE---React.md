@@ -5,18 +5,15 @@ Bonne remarque ! Si tu ouvres `index.html` directement dans le navigateur (en 
 la page reste vide **car React (et les imports JSX comme `App.jsx`) ne peuvent pas s'exécuter 
 directement depuis un fichier local sans compilation**.
 
----
 
 ### 💡 Pourquoi ?
 Le fichier `App.jsx` contient du **JSX**, du code qui doit être **transpilé** 
 (via un outil comme **Vite**, **Webpack**, ou **Parcel**) 
 en JavaScript standard avant de pouvoir fonctionner dans un navigateur.
 
----
 
 ### ✅ Deux solutions pour que ça fonctionne :
 
----
 
 ## 🟢 **Solution 1 (recommandée)** : Créer un projet avec [[Vite](https://vitejs.dev/)](https://vitejs.dev)
 
