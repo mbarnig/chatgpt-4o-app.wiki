@@ -14,7 +14,6 @@ en JavaScript standard avant de pouvoir fonctionner dans un navigateur.
 ### ✅ Deux solutions pour que ça fonctionne :
 
 ---
-
 ## 🟢 **Solution 1 (recommandée)** : Créer un projet avec [[Vite](https://vitejs.dev/)](https://vitejs.dev)
 
 Voici comment faire en 3 étapes :
@@ -38,8 +37,9 @@ npm run dev
 ```
 Et ouvre `http://localhost:5173`
 
----
+J'ai effectué les étapes comme proposé par ChatGPT-4o. _Les fichiers générés se trouvent dans la branche VITE de ce repositoire_.
 
+---
 ## 🔵 **Solution 2 (moins propre)** : Convertir tout en un fichier `index.html` **avec React intégré via CDN**
 
 Je peux te générer un fichier `index.html` **sans besoin de compilation**, avec React chargé depuis un CDN. 
