@@ -47,6 +47,6 @@ Tu pourras alors l’ouvrir **directement** dans ton navigateur, sans `npm`, san
 
 👉 Tu veux que je te fasse cette version « 100% locale » maintenant ?
 
-Le fichier index.html autonome se trouve dans la branche CDN de ce repositoire.
+_Le fichier index.html autonome se trouve dans la branche CDN de ce repositoire_.
 
 
