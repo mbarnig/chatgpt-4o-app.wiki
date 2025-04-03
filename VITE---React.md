@@ -1,12 +1,14 @@
 L'ouverture du fichier `index.html` a généré une page vide dans le navigateur, ce que j'ai signalé à ChatGPT-4o. Sa réponse m'a étonné :   
 ```markdown
 Bonne remarque ! Si tu ouvres `index.html` directement dans le navigateur (en double-cliquant par exemple), 
-la page reste vide **car React (et les imports JSX comme `App.jsx`) ne peuvent pas s'exécuter directement depuis un fichier local sans compilation**.
+la page reste vide **car React (et les imports JSX comme `App.jsx`) ne peuvent pas s'exécuter 
+directement depuis un fichier local sans compilation**.
 
 ---
 
 ### 💡 Pourquoi ?
-Le fichier `App.jsx` contient du **JSX**, du code qui doit être **transpilé** (via un outil comme **Vite**, **Webpack**, ou **Parcel**) 
+Le fichier `App.jsx` contient du **JSX**, du code qui doit être **transpilé** 
+(via un outil comme **Vite**, **Webpack**, ou **Parcel**) 
 en JavaScript standard avant de pouvoir fonctionner dans un navigateur.
 
 ---
