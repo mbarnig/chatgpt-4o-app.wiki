@@ -1,11 +1,13 @@
 L'ouverture du fichier `index.html` a généré une page vide dans le navigateur, ce que j'ai signalé à ChatGPT-4o. Sa réponse m'a étonné :   
 ```markdown
-Bonne remarque ! Si tu ouvres `index.html` directement dans le navigateur (en double-cliquant par exemple), la page reste vide **car React (et les imports JSX comme `App.jsx`) ne peuvent pas s'exécuter directement depuis un fichier local sans compilation**.
+Bonne remarque ! Si tu ouvres `index.html` directement dans le navigateur (en double-cliquant par exemple), 
+la page reste vide **car React (et les imports JSX comme `App.jsx`) ne peuvent pas s'exécuter directement depuis un fichier local sans compilation**.
 
 ---
 
 ### 💡 Pourquoi ?
-Le fichier `App.jsx` contient du **JSX**, du code qui doit être **transpilé** (via un outil comme **Vite**, **Webpack**, ou **Parcel**) en JavaScript standard avant de pouvoir fonctionner dans un navigateur.
+Le fichier `App.jsx` contient du **JSX**, du code qui doit être **transpilé** (via un outil comme **Vite**, **Webpack**, ou **Parcel**) 
+en JavaScript standard avant de pouvoir fonctionner dans un navigateur.
 
 ---
 
@@ -39,7 +41,8 @@ Et ouvre `http://localhost:5173`
 
 ## 🔵 **Solution 2 (moins propre)** : Convertir tout en un fichier `index.html` **avec React intégré via CDN**
 
-Je peux te générer un fichier `index.html` **sans besoin de compilation**, avec React chargé depuis un CDN. Tu pourras alors l’ouvrir **directement** dans ton navigateur, sans `npm`, sans Vite, rien.
+Je peux te générer un fichier `index.html` **sans besoin de compilation**, avec React chargé depuis un CDN. 
+Tu pourras alors l’ouvrir **directement** dans ton navigateur, sans `npm`, sans Vite, rien.
 
 👉 Tu veux que je te fasse cette version « 100% locale » maintenant ?
 ```
