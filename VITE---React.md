@@ -1,4 +1,5 @@
-L'ouverture du fichier `index.html` a généré une page vide dans le navigateur, ce que j'ai signalé à ChatGPT-4o. Sa réponse m'a étonné :   
+L'ouverture du fichier `index.html` a généré une page vide dans le navigateur, ce que j'ai signalé à ChatGPT-4o. Sa réponse m'a étonné : 
+  
 ```markdown
 Bonne remarque ! Si tu ouvres `index.html` directement dans le navigateur (en double-cliquant par exemple), 
 la page reste vide **car React (et les imports JSX comme `App.jsx`) ne peuvent pas s'exécuter 
@@ -22,21 +23,26 @@ en JavaScript standard avant de pouvoir fonctionner dans un navigateur.
 Voici comment faire en 3 étapes :
 
 #### 1. Installe Vite et React (si ce n'est pas déjà fait)
+```
+
 ```bash
 npm create vite@latest quiz-app -- --template react
 cd quiz-app
 npm install
 ```
-
+```markdown 
 #### 2. Copie les fichiers du `.zip`
 - Remplace `src/App.jsx` par le tien.
 - Ajoute les images dans `public/`.
 
 #### 3. Lance l'app localement
+``` 
+
 ```bash
 npm run dev
 ```
 
+```
 Et ouvre `http://localhost:5173`
 
 ---
