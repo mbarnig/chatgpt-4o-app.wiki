@@ -215,5 +215,6 @@ space-evenly – espace parfaitement égal entre et autour
 ``` 
 
 J'ai créé quelques fichiers `myindexN.html` pour tester la mise en page sur mobiles avec différentes valeurs de dvh : 
-
-
+* [myindex.html](https://github.com/mbarnig/chatgpt-4o-app/blob/PERF/myindex.html) 
+* [myindex2.html](https://github.com/mbarnig/chatgpt-4o-app/blob/PERF/myindex2.html) 
+* [myindex3.html](https://github.com/mbarnig/chatgpt-4o-app/blob/PERF/myindex3.html) 
