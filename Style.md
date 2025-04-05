@@ -2,6 +2,47 @@ prière d'expliquer vh, dvh, vw, dvw, rem, flex
 
 Avec plaisir ! Voici une explication claire et illustrée de ces propriétés CSS importantes :
 
+🎯 1. vh / dvh (Viewport Height)
+
+vh = 1% de la hauteur totale du viewport (écran visible, y compris les barres d’adresse/navigation).
+Ex: 100vh = 100% de la hauteur de la fenêtre, même si une partie est cachée par l'UI mobile.
+dvh = 1% de la hauteur dynamique visible (sans les barres d'outils en haut/bas).
+Plus fiable sur mobile ! 100dvh ≈ espace réellement disponible à l'écran.
+🔎 Pourquoi c’est important ? Sur mobile, 100vh peut donner une fausse impression de plein écran. 100dvh s’adapte en temps réel à ce qui est visible.
+
+📏 2. vw / dvw (Viewport Width)
+
+vw = 1% de la largeur du viewport.
+Ex: 50vw = moitié de la largeur visible.
+dvw = version dynamique (plus précise quand la barre latérale d’un navigateur est masquée, ex. en plein écran).
+Note : Sur desktop, vw et dvw sont souvent égaux, mais dvw est plus exact dans des cas complexes.
+
+🔡 3. rem (Root EM)
+
+rem = unité relative à la taille de police de l’élément <html>.
+Ex: si html { font-size: 16px; }, alors 1rem = 16px.
+Utile pour la typographie adaptative.
+💡 Par opposition :
+
+em est relative à la taille de police du parent direct (peut varier en cascade).
+rem est stable et plus prévisible pour le layout.
+🧱 4. Flex (Flexbox)
+
+Flexbox est un système CSS de mise en page flexible, qui permet de :
+
+Centrer facilement des éléments,
+Répartir l’espace disponible,
+Gérer l’alignement sans avoir à calculer manuellement les marges ou les tailles.
+Exemple :
+```css 
+.container {
+  display: flex;
+  justify-content: center; /* centrage horizontal */
+  align-items: center;     /* centrage vertical */
+}
+```
+
+
 📦 1. box-sizing
 
 Détermine comment la largeur et la hauteur d’un élément sont calculées :
