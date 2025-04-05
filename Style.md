@@ -214,4 +214,6 @@ space-evenly – espace parfaitement égal entre et autour
 }
 ``` 
 
+J'ai créé quelques fichiers `myindexN.html` pour tester la mise en page sur mobiles avec différentes valeurs de dvh : 
+
 
