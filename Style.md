@@ -26,6 +26,7 @@ Utile pour la typographie adaptative.
 
 em est relative à la taille de police du parent direct (peut varier en cascade).
 rem est stable et plus prévisible pour le layout.
+
 🧱 4. Flex (Flexbox)
 
 Flexbox est un système CSS de mise en page flexible, qui permet de :
@@ -41,7 +42,6 @@ Exemple :
   align-items: center;     /* centrage vertical */
 }
 ```
-
 
 📦 1. box-sizing
 
@@ -59,7 +59,7 @@ width inclut contenu + padding + border.
   padding: 20px;
   box-sizing: border-box; /* L'élément fera bien 200px au total */
 }
-```. 
+```
 
 🖼️ 2. object-fit
 
