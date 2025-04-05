@@ -68,4 +68,109 @@ Syntaxe :
 
 ```css
 box-shadow: offsetX offsetY blur-radius spread-radius color;
+
+.card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
 ```
+
+0 4px = l’ombre se décale vers le bas de 4px,
+8px = flou,
+rgba(0,0,0,0.2) = couleur noire semi-transparente.
+
+--------
+
+🖱️ 1. cursor
+
+Contrôle le type de curseur qui s’affiche quand on survole un élément.
+
+🔸 Valeurs courantes :
+default – curseur classique (flèche)
+pointer – main (utilisé pour les liens/boutons)
+text – curseur texte (barre verticale)
+not-allowed – interdit (⛔)
+wait – sablier
+✅ Exemple :
+
+```css
+button {
+  cursor: pointer; /* indique que c'est cliquable */
+}
+```
+
+🎯 2. transform
+
+Permet de modifier visuellement un élément : translation, rotation, échelle, etc.
+
+🔸 Principales fonctions :
+translateX(20px) – déplacement horizontal
+translateY(-10px) – déplacement vertical
+scale(1.2) – agrandir
+rotate(45deg) – tourner
+✅ Exemple :
+
+```css
+img:hover {
+  transform: scale(1.1); /* zoom léger au survol */
+}
+```
+
+🧭 3. flex-direction
+
+Définit la direction des éléments dans un conteneur flex.
+
+🔸 Valeurs :
+row – (par défaut) éléments en ligne de gauche à droite
+column – éléments empilés verticalement
+row-reverse – ligne droite à gauche
+column-reverse – de bas en haut
+✅ Exemple :
+
+```css
+.container {
+  display: flex;
+  flex-direction: column; /* empile les éléments verticalement */
+}
+```
+📍 4. position
+
+Permet de positionner un élément plus précisément.
+
+🔸 Valeurs :
+static – (par défaut) position normale
+relative – décalage par rapport à sa position normale
+absolute – position par rapport à l’élément parent le plus proche en relative/absolute/fixed
+fixed – position fixée dans la fenêtre (ex: barre de navigation)
+sticky – reste fixé en haut quand on scrolle
+✅ Exemple :
+
+```css 
+.banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+``` 
+
+🧩 5. justify-content
+
+Contrôle l’alignement des éléments enfants le long de l’axe principal (défini par flex-direction).
+
+🔸 Valeurs :
+flex-start – alignés au début
+flex-end – alignés à la fin
+center – centrés
+space-between – espace égal entre les éléments
+space-around – espace égal autour
+space-evenly – espace parfaitement égal entre et autour
+✅ Exemple :
+
+```css
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+``` 
+
+
