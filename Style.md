@@ -48,3 +48,24 @@ Différent de margin, qui est extérieur à l’élément.
 }
 ```
 
+🧭 4. z-index
+
+Contrôle l’ordre d’empilement des éléments (ce qui est au-dessus ou en-dessous).
+
+✅ Exemple :
+```css.modal {
+  position: absolute;
+  z-index: 1000; /* affichée au-dessus des autres éléments */
+}
+```
+Nécessite une propriété position (ex: relative, absolute, fixed).
+
+🌫️ 5. box-shadow
+
+Ajoute une ombre portée autour d’un élément.
+
+Syntaxe :
+
+```css
+box-shadow: offsetX offsetY blur-radius spread-radius color;
+```
